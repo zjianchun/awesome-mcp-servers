@@ -289,6 +289,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Zenable](https://docs.zenable.io/integrations/mcp/getting-started)** - Clean up sloppy AI code and prevent vulnerabilities
 - **[ZenML](https://github.com/zenml-io/mcp-zenml)** - Interact with your MLOps and LLMOps pipelines through your [ZenML](https://www.zenml.io) MCP server
 - **[AnyCrawl](https://github.com/any4ai/anycrawl-mcp-server)** - [AnyCrawl](https://anycrawl.dev) MCP Server, Powerful web scraping and crawling for Cursor, Claude, and other LLM clients via the Model Context Protocol (MCP).
+- **[ZeroClip](https://github.com/zjianchun/zeroclip-mcp)** - Watermark-free AI video clipping MCP server for turning YouTube, Twitch, Kick, TikTok, Vimeo, X, and Google Drive videos into 9:16 vertical Shorts with word-level captions and 0-credit re-renders. Hosted endpoint at [https://zeroclip.app/api/mcp](https://zeroclip.app/mcp).
 
 ## Community Servers
 
